@@ -1,0 +1,167 @@
+/* ============================================================================
+   page.css — El Hamd Sea Food
+   The design system (tokens, base, components, motion) comes from
+   https://kareemaboeluser.github.io/design-system/system/system.css
+   This file holds ONLY:
+     1. the client theme: the three accent slots + surface/ink swap
+     2. page patterns the system does not ship yet (listed in the report)
+   ============================================================================ */
+
+/* ---- 1. client theme: accent slots + paper/ink swap --------------------- */
+:root{
+  --paper:      #f7f2e8;
+  --surface-50: #efe7d8;
+  --surface-100:#e7ddca;
+  --ink-900:    #0c2b31;   /* also the dark section ground */
+  --ink-700:    #17414a;
+  --ink-600:    #33555c;
+  --line-200:   #d9cfbb;
+  --line-100:   #e6ddcb;
+  --bg:         var(--paper);
+  --accent:      #c9902f;
+  --accent-hover:#a9761f;
+  --accent-soft: #f3e4c6;
+  --on-accent:   #1a1206;
+}
+
+/* ---- 2. page patterns (not in the system) ------------------------------- */
+
+/* 2a. unofficial-demo strip above the header */
+.topbar{
+  background:var(--ink-900);color:var(--paper);
+  font-size:var(--fs-micro);line-height:1.5;text-align:center;
+  padding:var(--sp-2) var(--sp-4);
+}
+
+/* 2b. header extras: brand sub-line, phone button */
+.brand__sub{font-size:var(--fs-micro);font-weight:var(--fw-normal);color:var(--text-muted)}
+.hd__tel{display:none}
+@media (min-width:1024px){.hd__tel{display:inline-flex}}
+@media (min-width:768px){.hd__order{display:none}}
+
+/* 2c. drawer (system ships .drawer; these are its links) */
+.drawer__nav{display:flex;flex-direction:column;gap:var(--sp-1)}
+.drawer__nav a{
+  padding-block:var(--sp-3);border-block-end:1px solid var(--border);
+  font-size:var(--fs-3);text-decoration:none;color:var(--ink-900);
+}
+
+/* 2d. hero media composition: one main figure, one offset figure, one tag */
+.hero__figure{position:relative;margin:0}
+.hero__main{border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--e-3);aspect-ratio:5/4}
+.hero__main img{inline-size:100%;block-size:100%;object-fit:cover;will-change:transform}
+.hero__sub{
+  position:absolute;inset-block-end:-24px;inset-inline-end:0;inline-size:46%;
+  border-radius:var(--r-lg);overflow:hidden;border:6px solid var(--paper);box-shadow:var(--e-2);
+}
+.hero__sub img{aspect-ratio:1/1;object-fit:cover;inline-size:100%}
+.hero__tag{
+  position:absolute;inset-block-start:12px;inset-inline-end:12px;
+  background:color-mix(in srgb,var(--ink-900) 82%,transparent);color:#fff;
+  font-size:var(--fs-micro);padding:6px 12px;border-radius:var(--r-full);
+  backdrop-filter:blur(6px);
+}
+.hero__facts{margin-block-start:var(--sp-5)}
+@media (min-width:1024px){.hero__sub{inset-block-end:-32px;inset-inline-end:-28px;inline-size:42%}}
+
+
+.hero .t-lede{max-inline-size:var(--measure-text)}
+
+/* 2e. text marquee (a motion pattern the system does not cover) */
+.marquee{
+  background:var(--ink-900);color:var(--surface-50);padding-block:var(--sp-3);
+  overflow:hidden;border-block:1px solid rgba(255,255,255,.08);
+}
+.marquee__in{display:flex;gap:var(--sp-6);inline-size:max-content;animation:marquee 42s linear infinite}
+.marquee:hover .marquee__in{animation-play-state:paused}
+.marquee__in span{
+  font-size:var(--fs-3);font-weight:var(--fw-medium);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:var(--sp-6);opacity:.92;
+}
+.marquee__in span::after{content:"◆";color:var(--accent);font-size:10px}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee__in{animation:none}}
+
+/* 2f. dish grid + dish card (price is the loudest thing after the name) */
+.menu__panel{margin-block-start:var(--sp-5)}
+.menu__grid{display:grid;gap:var(--grid-gap);grid-template-columns:1fr}
+@media (min-width:520px){.menu__grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1024px){.menu__grid{grid-template-columns:repeat(4,1fr)}}
+.dish{padding:0;gap:0}
+.dish__media{margin:0;aspect-ratio:4/3;--x:0;border-start-start-radius:var(--r-card);
+  border-start-end-radius:var(--r-card)}
+/* bias the crop up so the photo's own corner label sits out of frame */
+.dish__media img{object-position:center 22%}
+.dish__t{padding:var(--sp-4) var(--sp-4) 0;font-size:var(--fs-3);line-height:1.35}
+.dish__d{padding:var(--sp-1) var(--sp-4) 0;color:var(--text-muted);font-size:var(--fs-1);line-height:1.55}
+.dish__pr{display:flex;align-items:baseline;gap:6px;padding:var(--sp-3) var(--sp-4) var(--sp-4);margin-block-start:auto}
+.dish__p{font-size:var(--fs-5);font-weight:var(--fw-bold);line-height:1}
+.dish__cur{font-size:var(--fs-1);color:var(--text-muted)}
+
+/* 2g. menu price list with dotted leaders (restaurant pattern) */
+.menu__list{margin-block-start:var(--sp-6);padding-block-start:var(--sp-5);border-block-start:1px solid var(--border)}
+.menu__lh{margin-block-end:var(--sp-4)}
+.pricelist{display:grid;gap:var(--sp-3)}
+@media (min-width:768px){.pricelist{grid-template-columns:1fr 1fr;column-gap:var(--sp-7);max-inline-size:52rem}}
+.pricerow{display:flex;align-items:baseline;gap:var(--sp-2);font-size:var(--fs-2);line-height:1.5}
+.pricerow__dots{flex:1 1 auto;border-block-end:1px dotted var(--line-200);translate:0 -4px}
+.pricerow__price{font-weight:var(--fw-medium);white-space:nowrap;font-size:var(--fs-1);color:var(--ink-700)}
+
+/* 2h. full-bleed photo band with a scrim (system has .cta-band, no image band) */
+.band{position:relative;min-block-size:340px;display:grid;place-items:center;overflow:clip;background:#08211f;isolation:isolate}
+.band img{position:absolute;inset:0;inline-size:100%;block-size:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg,rgba(6,26,29,.5),rgba(6,26,29,.8))}
+.band__t{position:relative;z-index:1;text-align:center;color:#fff;padding:var(--sp-7) var(--sp-4);
+  display:grid;gap:var(--sp-4);justify-items:center}
+.band__t .t-h2{color:#fff;max-inline-size:24ch}
+
+/* 2i. dark section (the system's dark surface is .cta-band only) */
+.section-dark{background:var(--ink-900);color:var(--paper)}
+.section-dark .t-h2,.section-dark .branch .t-h3{color:var(--paper)}
+.section-dark .t-eyebrow{color:color-mix(in srgb,var(--paper) 58%,transparent)}
+.section-dark .section-head .t-body{color:color-mix(in srgb,var(--paper) 76%,transparent)}
+.branch{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--r-lg);padding:var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-3);
+}
+.branch__a{color:color-mix(in srgb,var(--paper) 80%,transparent);font-size:var(--fs-2);line-height:1.6}
+.branch__tel{
+  display:inline-flex;align-items:center;min-block-size:38px;padding:0 var(--sp-3);
+  border:1px solid rgba(255,255,255,.22);border-radius:var(--r-full);
+  font-size:var(--fs-1);text-decoration:none;color:var(--paper);
+  transition:background var(--dur-2) var(--ease-standard),border-color var(--dur-2) var(--ease-standard);
+}
+.branch__tel:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4)}
+.section-dark .btn-ghost{color:var(--paper);border-color:rgba(255,255,255,.3)}
+.section-dark .btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* 2j. numbered step card */
+.step{padding:var(--sp-5);background:var(--paper);border:1px solid var(--border);border-radius:var(--r-lg)}
+.step__n{display:block;font-size:var(--fs-7);line-height:1;color:var(--accent);
+  font-weight:var(--fw-bold);margin-block-end:var(--sp-2)}
+.step .t-h4{margin-block-end:var(--sp-1)}
+
+/* 2k. footer extras */
+.ft__logo{font-size:var(--fs-5);font-weight:var(--fw-bold);color:var(--ink-900);margin-block-end:var(--sp-2)}
+.ft__soc a{text-decoration:none;border:1px solid var(--border);border-radius:var(--r-full);
+  padding:6px var(--sp-3);font-size:var(--fs-1)}
+.ft__soc{margin-block-start:var(--sp-3)}
+.ft__note{margin-block-start:var(--sp-6);padding-block-start:var(--sp-4);
+  border-block-start:1px solid var(--border);max-inline-size:70ch}
+
+/* 2l. sticky mobile action bar (system has no bottom action bar) */
+.orderbar{
+  position:fixed;inset-inline:0;inset-block-end:0;z-index:calc(var(--z-header) - 1);
+  display:flex;gap:var(--sp-2);padding:var(--sp-3) var(--sp-4) calc(var(--sp-3) + env(safe-area-inset-bottom));
+  background:color-mix(in oklab,var(--paper) 92%,transparent);backdrop-filter:blur(12px);
+  border-block-start:1px solid var(--border);
+  transform:translateY(110%);transition:transform var(--dur-4) var(--ease-out);
+}
+.orderbar.is-visible{transform:none}
+.orderbar .btn{flex:1}
+@media (min-width:1024px){.orderbar{display:none}}
+
+/* 2m. CTA variant: the system's primary is ink; this client's hero CTA is the accent */
+.btn-cta{--btn-bg:var(--accent);--btn-fg:var(--on-accent)}
+.btn-cta:hover{--btn-bg:var(--accent-hover);--btn-fg:#fff}
