@@ -127,9 +127,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 </style>
 <link rel="preload" href="https://kareemaboeluser.github.io/design-system/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="https://kareemaboeluser.github.io/design-system/system/system.css" as="style">
-<link rel="stylesheet" href="https://kareemaboeluser.github.io/design-system/system/system.css" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://kareemaboeluser.github.io/design-system/system/system.css"></noscript>
+<link rel="preload" href="https://kareemaboeluser.github.io/design-system/system/bundle.css" as="style">
+<link rel="stylesheet" href="https://kareemaboeluser.github.io/design-system/system/bundle.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://kareemaboeluser.github.io/design-system/system/bundle.css"></noscript>
 <link rel="stylesheet" href="page.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c2b31'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23c9902f'%3E%D8%AD%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
@@ -197,8 +197,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
           </div>
         </div>
         <figure class="hero__figure">
-          <div class="hero__main"><img src="img/hero-plate.webp" alt="طبق جمبري بالصوص من قائمة الحمد سي فود" width="1400" height="1120" fetchpriority="high"></div>
-          <div class="hero__sub"><img src="img/hero-flatlay.webp" alt="أطباق سي فود متعددة على طاولة" width="700" height="700" loading="lazy"></div>
+          <div class="hero__main"><picture>
+        <source type="image/avif" srcset="img/gen/hero-plate-720.avif 720w, img/gen/hero-plate-1440.avif 1440w" sizes="(min-width: 1024px) 55vw, 100vw">
+        <source type="image/webp" srcset="img/gen/hero-plate-720.webp 720w, img/gen/hero-plate-1440.webp 1440w" sizes="(min-width: 1024px) 55vw, 100vw">
+        <img src="img/gen/hero-plate-720.webp" alt="طبق جمبري بالصوص من قائمة الحمد سي فود" width="1400" height="1120" fetchpriority="high" decoding="async">
+      </picture></div>
+          <div class="hero__sub"><picture>
+        <source type="image/avif" srcset="img/gen/hero-flatlay-720.avif 720w, img/gen/hero-flatlay-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 60vw">
+        <source type="image/webp" srcset="img/gen/hero-flatlay-720.webp 720w, img/gen/hero-flatlay-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 60vw">
+        <img src="img/gen/hero-flatlay-720.webp" alt="أطباق سي فود متعددة على طاولة" width="700" height="700" loading="lazy" decoding="async">
+      </picture></div>
           <span class="hero__tag">أسيوط · كورنيش النيل</span>
         </figure>
       </div>
@@ -234,25 +242,41 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/meals-28.webp" alt="وجبة الحمد" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/meals-28-720.avif 720w, img/gen/meals-28-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/meals-28-720.webp 720w, img/gen/meals-28-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/meals-28-720.webp" alt="وجبة الحمد" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">وجبة الحمد</h3>
             <p class="card-text dish__d">فيليه - جمبري -سبيط -أرز صياديه - سلطة -كانز</p>
             <p class="dish__pr"><span class="dish__p num">250</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/meals-27.webp" alt="وجبة مكس سي فود" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/meals-27-720.avif 720w, img/gen/meals-27-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/meals-27-720.webp 720w, img/gen/meals-27-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/meals-27-720.webp" alt="وجبة مكس سي فود" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">وجبة مكس سي فود</h3>
             <p class="card-text dish__d">جمبري مشوي - سبيط مشوي -فيلية مشوي -أرز كاري -سلطه</p>
             <p class="dish__pr"><span class="dish__p num">250</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/meals-34.webp" alt="وجبة الأكيل" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/meals-34-720.avif 720w, img/gen/meals-34-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/meals-34-720.webp 720w, img/gen/meals-34-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/meals-34-720.webp" alt="وجبة الأكيل" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">وجبة الأكيل</h3>
             <p class="card-text dish__d">قطعتين فيليه مشوي - 2 قطعه كفتة جمبري - 3 قطعة جمبري بترفلاي + ارز + سلطة</p>
             <p class="dish__pr"><span class="dish__p num">250</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/meals-36.webp" alt="وجبة بلطي" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/meals-36-720.avif 720w, img/gen/meals-36-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/meals-36-720.webp 720w, img/gen/meals-36-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/meals-36-720.webp" alt="وجبة بلطي" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">وجبة بلطي</h3>
             <p class="card-text dish__d">نص بلطي - أرز صياديه - سلطة - كانز</p>
             <p class="dish__pr"><span class="dish__p num">140</span><span class="dish__cur">ج.م</span></p>
@@ -264,13 +288,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/tagine-31.webp" alt="طاجن السعادة" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/tagine-31-720.avif 720w, img/gen/tagine-31-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/tagine-31-720.webp 720w, img/gen/tagine-31-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/tagine-31-720.webp" alt="طاجن السعادة" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">طاجن السعادة</h3>
             
             <p class="dish__pr"><span class="dish__p num">230</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/tagine-32.webp" alt="طاجن مكرونة بالسي فود" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/tagine-32-720.avif 720w, img/gen/tagine-32-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/tagine-32-720.webp 720w, img/gen/tagine-32-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/tagine-32-720.webp" alt="طاجن مكرونة بالسي فود" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">طاجن مكرونة بالسي فود</h3>
             
             <p class="dish__pr"><span class="dish__p num">170</span><span class="dish__cur">ج.م</span></p>
@@ -283,25 +315,41 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/fish-55.webp" alt="سبيط" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/fish-55-720.avif 720w, img/gen/fish-55-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/fish-55-720.webp 720w, img/gen/fish-55-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/fish-55-720.webp" alt="سبيط" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">سبيط</h3>
             <p class="card-text dish__d">السعر للكيلو _ قد يتغير سعر الاسماك الفريش حسب اليوم</p>
             <p class="dish__pr"><span class="dish__p num">650</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/fish-60.webp" alt="دنيس" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/fish-60-720.avif 720w, img/gen/fish-60-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/fish-60-720.webp 720w, img/gen/fish-60-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/fish-60-720.webp" alt="دنيس" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">دنيس</h3>
             <p class="card-text dish__d">السعر للكيلو _ قد يتغير سعر الاسماك الفريش حسب اليوم</p>
             <p class="dish__pr"><span class="dish__p num">600</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/fish-69.webp" alt="هامور" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/fish-69-720.avif 720w, img/gen/fish-69-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/fish-69-720.webp 720w, img/gen/fish-69-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/fish-69-720.webp" alt="هامور" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">هامور</h3>
             <p class="card-text dish__d">السعر للكيلو _ قد يتغير سعر الاسماك الفريش حسب اليوم</p>
             <p class="dish__pr"><span class="dish__p num">600</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/fish-52.webp" alt="كابوريا" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/fish-52-720.avif 720w, img/gen/fish-52-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/fish-52-720.webp 720w, img/gen/fish-52-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/fish-52-720.webp" alt="كابوريا" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">كابوريا</h3>
             <p class="card-text dish__d">السعر للكيلو _ قد يتغير سعر الاسماك الفريش حسب اليوم</p>
             <p class="dish__pr"><span class="dish__p num">380</span><span class="dish__cur">ج.م</span></p>
@@ -333,13 +381,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/shrimp-40.webp" alt="جمبري جامبو" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/shrimp-40-720.avif 720w, img/gen/shrimp-40-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/shrimp-40-720.webp 720w, img/gen/shrimp-40-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/shrimp-40-720.webp" alt="جمبري جامبو" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">جمبري جامبو</h3>
             
             <p class="dish__pr"><span class="dish__p num">1600</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/shrimp-38.webp" alt="جمبري وسط" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/shrimp-38-720.avif 720w, img/gen/shrimp-38-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/shrimp-38-720.webp 720w, img/gen/shrimp-38-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/shrimp-38-720.webp" alt="جمبري وسط" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">جمبري وسط</h3>
             <p class="card-text dish__d">جمبري وسط الحجم 1200</p>
             <p class="dish__pr"><span class="dish__p num">1200</span><span class="dish__cur">ج.م</span></p>
@@ -351,13 +407,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/starters-85.webp" alt="جندوفلي" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/starters-85-720.avif 720w, img/gen/starters-85-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/starters-85-720.webp 720w, img/gen/starters-85-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/starters-85-720.webp" alt="جندوفلي" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">جندوفلي</h3>
             <p class="card-text dish__d">جندوفلي (بورسعيدي - أسكندراني - دمياطي )</p>
             <p class="dish__pr"><span class="dish__p num">250</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/starters-83.webp" alt="أسبرنج رول جمبري" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/starters-83-720.avif 720w, img/gen/starters-83-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/starters-83-720.webp 720w, img/gen/starters-83-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/starters-83-720.webp" alt="أسبرنج رول جمبري" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">أسبرنج رول جمبري</h3>
             
             <p class="dish__pr"><span class="dish__p num">140</span><span class="dish__cur">ج.م</span></p>
@@ -372,7 +436,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-6" role="tabpanel" aria-labelledby="tab-6" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/soup-44.webp" alt="شوربة الحمد" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/soup-44-720.avif 720w, img/gen/soup-44-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/soup-44-720.webp 720w, img/gen/soup-44-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/soup-44-720.webp" alt="شوربة الحمد" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">شوربة الحمد</h3>
             
             <p class="dish__pr"><span class="dish__p num">150</span><span class="dish__cur">ج.م</span></p>
@@ -385,13 +453,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-7" role="tabpanel" aria-labelledby="tab-7" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/rice-77.webp" alt="أرز بايلا" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/rice-77-720.avif 720w, img/gen/rice-77-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/rice-77-720.webp 720w, img/gen/rice-77-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/rice-77-720.webp" alt="أرز بايلا" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">أرز بايلا</h3>
             <p class="card-text dish__d">ارز بايلا سي فود ب 280</p>
             <p class="dish__pr"><span class="dish__p num">280</span><span class="dish__cur">ج.م</span></p>
           </article>
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/rice-80.webp" alt="مكرونه سي فود" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/rice-80-720.avif 720w, img/gen/rice-80-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/rice-80-720.webp 720w, img/gen/rice-80-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/rice-80-720.webp" alt="مكرونه سي فود" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">مكرونه سي فود</h3>
             <p class="card-text dish__d">مكرونه سي فود صوص ابيض او احمر ب 150</p>
             <p class="dish__pr"><span class="dish__p num">150</span><span class="dish__cur">ج.م</span></p>
@@ -407,7 +483,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-8" role="tabpanel" aria-labelledby="tab-8" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/salad-90.webp" alt="سلطة سي فود" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/salad-90-720.avif 720w, img/gen/salad-90-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/salad-90-720.webp 720w, img/gen/salad-90-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/salad-90-720.webp" alt="سلطة سي فود" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">سلطة سي فود</h3>
             
             <p class="dish__pr"><span class="dish__p num">130</span><span class="dish__cur">ج.م</span></p>
@@ -419,7 +499,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <div class="tab-panel menu__panel" id="panel-9" role="tabpanel" aria-labelledby="tab-9" hidden>
           <div class="menu__grid">
           <article class="dish card">
-            <div class="card-media dish__media"><img src="img/sauce-103.webp" alt="ليمون بتر صوص" loading="lazy" width="900" height="900"></div>
+            <div class="card-media dish__media"><picture>
+        <source type="image/avif" srcset="img/gen/sauce-103-720.avif 720w, img/gen/sauce-103-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/sauce-103-720.webp 720w, img/gen/sauce-103-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/sauce-103-720.webp" alt="ليمون بتر صوص" width="900" height="900" loading="lazy" decoding="async">
+      </picture></div>
             <h3 class="card-title dish__t">ليمون بتر صوص</h3>
             
             <p class="dish__pr"><span class="dish__p num">100</span><span class="dish__cur">ج.م</span></p>
@@ -449,7 +533,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
   </section>
 
   <section class="band">
-    <img src="img/band-display.webp" alt="" width="1600" height="900">
+    <picture>
+        <source type="image/avif" srcset="img/gen/band-display-720.avif 720w, img/gen/band-display-1440.avif 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <source type="image/webp" srcset="img/gen/band-display-720.webp 720w, img/gen/band-display-1440.webp 1440w" sizes="(min-width: 1024px) 30vw, 45vw">
+        <img src="img/gen/band-display-720.webp" alt="" width="1600" height="900" decoding="async">
+      </picture>
     <div class="band__t">
       <h2 class="t-h2">فرعان، وستة أرقام توصيل</h2>
       <a class="btn btn-cta" href="#branches">اختار فرعك</a>
